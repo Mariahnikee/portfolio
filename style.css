@@ -1044,25 +1044,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   line-height: 1.4;
 }
 .pr-card p{
-  margin: 0 0 18px;
+  margin: 0;
   font-size: 14px;
-}
-.pr-link{
-  margin-top: auto;
-  align-self: flex-start;
-  padding: 8px 14px;
-  background: rgb(16, 16, 65);
-  color: rgb(227, 223, 223);
-  border-radius: 20px;
-  font-family: Geneva;
-  font-size: 13px;
-  font-weight: bold;
-  text-decoration: none;
-}
-.pr-link:hover{
-  background: transparent;
-  color: rgb(16, 16, 65);
-  box-shadow: inset 0 0 0 1px grey;
 }
 .pr-note{
   max-width: 800px;
