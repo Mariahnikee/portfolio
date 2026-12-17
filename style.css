@@ -1142,6 +1142,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .project-writeup .tech + .case-study{
   margin-top: 5px;
 }
+.project-writeup .case-study + .case-study{
+  margin: 8px 0 0 8px;
+}
 @media screen and (min-width: 769px) and (max-width: 1100px) {
   .nav{
     gap: 18px;

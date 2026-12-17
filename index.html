@@ -174,10 +174,33 @@
             <div id="projects" class="scroll-element js-scroll slide-left">
             <h2>PROJECTS</h2>
             <hr class="sub-mark">
-            <p>Live websites I've built for real businesses, followed by some earlier projects.</p>
+            <p>An AI document question-answering app, live websites I've built for real businesses, then some earlier projects.</p>
             </div>
 
             <div class="publication-container">
+                  <article id="knowra" class="my-projects fade-in">
+                <div class="project-card">
+                <img src="assets/knowra.webp" alt="Knowra homepage showing a question, its answer and the highlighted passage on page 4 of a returns policy" width="960" height="406" loading="lazy" class="project-img"/>
+                </div>
+                <div id="knowra-writeup" class="project-writeup">
+                    <span class="project-label">AI app · Retrieval-augmented generation (RAG)</span>
+                    <h3>Knowra</h3>
+                    <p>Knowra answers questions about your documents and shows the passage behind every statement. Upload a
+                    PDF, Word or text file, ask a question, and each answer comes with a highlighted quote and page number,
+                    or a clear "the documents don't cover this".</p>
+                    <p><b>Under the hood:</b> documents are split into passages, turned into Gemini embeddings and stored in
+                    PostgreSQL with pgvector. The server rejects any answer whose quotes aren't found word for word in the source.</p>
+                    <p><b>Measured:</b> on 44 labelled questions over invented test documents, the right passage ranked in the
+                    top 3 for 97% of questions (BM25 keyword search: 89%). Every answerable question was answered correctly with
+                    a correct citation, and all 9 unanswerable questions were declined.</p>
+                    <p><i>Hosted on free plans, so the first visit can take about a minute to wake up. Please use sample documents only.</i></p>
+                    <ul class="tech"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>FastAPI</li><li>PostgreSQL / pgvector</li><li>Gemini API</li><li>Docker</li><li>GitHub Actions</li></ul>
+                    <a href="https://knowraai.netlify.app/" class="case-study" target="_blank" rel="noopener">LIVE DEMO</a>
+                    <a href="https://github.com/Mariahnikee/knowra" class="case-study" target="_blank" rel="noopener">VIEW CODE</a>
+                    <a href="https://github.com/Mariahnikee/knowra/blob/main/docs/evaluation.md" class="case-study" target="_blank" rel="noopener">EVALUATION</a>
+                </div>
+            </article>
+
                   <article id="shopmk" class="my-projects fade-in">
                 <div class="project-card">
                 <img src="assets/shopmk.webp" alt="Shop MK Finds homepage with home decor products" width="800" height="420" loading="lazy" class="project-img"/>
